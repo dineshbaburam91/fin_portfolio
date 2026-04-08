@@ -21,7 +21,7 @@ A local web dashboard that parses your Zerodha statement files and gives you a f
 ### 1. Clone / navigate to the project folder
 
 ```bash
-cd /path/to/myprofolio
+cd /path/to/fin_portfolio
 ```
 
 ### 2. (Optional but recommended) Create a virtual environment
