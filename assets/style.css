@@ -1,0 +1,211 @@
+/* =============================================
+   Zerodha Portfolio Review – Custom Styles
+   Dark, professional financial dashboard theme
+   ============================================= */
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --bg-base:       #11111b;
+  --bg-surface:    #181825;
+  --bg-overlay:    #1e1e2e;
+  --border-color:  #313244;
+  --text-primary:  #cdd6f4;
+  --text-muted:    #6c7086;
+  --accent-blue:   #4fc3f7;
+  --accent-teal:   #4db6ac;
+  --accent-green:  #00c853;
+  --accent-red:    #ff5252;
+  --accent-orange: #ffa726;
+  --accent-purple: #ce93d8;
+}
+
+/* ── Base ─────────────────────────────────── */
+
+body, html {
+  background-color: var(--bg-base) !important;
+  color: var(--text-primary) !important;
+  font-family: 'Inter', sans-serif !important;
+  font-size: 14px;
+}
+
+.main-container {
+  max-width: 1400px;
+  padding: 1.5rem 2rem;
+}
+
+/* ── Header ───────────────────────────────── */
+
+.app-header {
+  padding: 1.5rem 0 0.5rem;
+}
+
+.app-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--accent-blue);
+  letter-spacing: -0.5px;
+}
+
+.divider {
+  border-color: var(--border-color) !important;
+  margin: 1.25rem 0;
+}
+
+/* ── Section blocks ───────────────────────── */
+
+.section-block {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.section-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 1.25rem;
+}
+
+/* ── Upload cards ─────────────────────────── */
+
+.upload-card {
+  background: var(--bg-overlay) !important;
+  border: 1px solid var(--border-color) !important;
+  border-radius: 10px !important;
+  transition: border-color 0.2s ease;
+}
+
+.upload-card:hover {
+  border-color: var(--accent-blue) !important;
+}
+
+.upload-icon {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+.upload-label {
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.upload-desc {
+  font-size: 0.82rem;
+  margin: 0;
+}
+
+.upload-zone {
+  border: 2px dashed var(--border-color) !important;
+  border-radius: 8px !important;
+  padding: 1.25rem 1rem !important;
+  text-align: center;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: border-color 0.2s ease, background 0.2s ease;
+  background: var(--bg-base) !important;
+}
+
+.upload-zone:hover {
+  border-color: var(--accent-blue) !important;
+  background: rgba(79, 195, 247, 0.05) !important;
+  color: var(--accent-blue);
+}
+
+.upload-status {
+  font-size: 0.82rem;
+  min-height: 1.4rem;
+}
+
+/* ── Summary cards ────────────────────────── */
+
+.summary-card {
+  background: var(--bg-overlay) !important;
+  border: 1px solid var(--border-color) !important;
+  border-radius: 10px !important;
+}
+
+.summary-card .card-body {
+  padding: 1rem 1.2rem;
+}
+
+.card-label {
+  font-size: 0.78rem;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+/* ── Tabs ─────────────────────────────────── */
+
+.nav-tabs {
+  border-bottom: 1px solid var(--border-color) !important;
+}
+
+.nav-tabs .nav-link {
+  color: var(--text-muted) !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0.6rem 1.2rem;
+  font-weight: 500;
+  border-radius: 0 !important;
+  transition: color 0.2s ease;
+}
+
+.nav-tabs .nav-link:hover {
+  color: var(--accent-blue) !important;
+}
+
+.nav-tabs .nav-link.active {
+  color: var(--accent-blue) !important;
+  border-bottom: 2px solid var(--accent-blue) !important;
+  font-weight: 600;
+}
+
+/* ── Charts ───────────────────────────────── */
+
+.js-plotly-plot .plotly .main-svg {
+  border-radius: 8px;
+}
+
+/* ── DataTable overrides ──────────────────── */
+
+.dash-table-container .dash-spreadsheet-container .dash-spreadsheet-inner td,
+.dash-table-container .dash-spreadsheet-container .dash-spreadsheet-inner th {
+  font-family: 'Inter', sans-serif !important;
+  font-size: 0.83rem;
+}
+
+.dash-filter input {
+  background: var(--bg-base) !important;
+  color: var(--text-primary) !important;
+  border: 1px solid var(--border-color) !important;
+  border-radius: 4px;
+}
+
+/* ── Alerts ───────────────────────────────── */
+
+.alert-secondary {
+  background: var(--bg-overlay) !important;
+  border: 1px solid var(--border-color) !important;
+  color: var(--text-muted) !important;
+}
+
+/* ── Footer ───────────────────────────────── */
+
+.footer-note {
+  font-size: 0.78rem;
+  padding-bottom: 1.5rem;
+}
+
+/* ── Scrollbar ────────────────────────────── */
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-base); }
+::-webkit-scrollbar-thumb { background: var(--border-color); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--accent-blue); }
